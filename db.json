@@ -1,0 +1,57 @@
+{
+  "resumeDatas": [
+    {
+      "fullName": "oiuyutffcghij",
+      "location": "ihgvhbnkml",
+      "jobRole": "Content Writer",
+      "email": "hhkjbm",
+      "contactNumber": "vjvjvvm",
+      "linkedinLink": "jvjvjvvmbv",
+      "githubLink": "bkkbbmbmb",
+      "degree": "kjgjhgvb",
+      "university": "jhgfvhihhv",
+      "year": "0kjvk",
+      "skills": [
+        "Content Writing",
+        "SEO Writing",
+        "Research",
+        "Editing",
+        "Storytelling",
+        "Blog Writing",
+        "Copywriting",
+        "Content Strategy",
+        "Proofreading",
+        "Creative Writing",
+        "spam"
+      ],
+      "summary": "Content writer skilled in creating engaging and informative content for websites, blogs, and marketing campaigns with a strong focus on storytelling and clarity.",
+      "id": 7
+    },
+    {
+      "fullName": "ggvjvuv",
+      "location": "uggvkvhvhv",
+      "jobRole": "Machine Learning Engineer",
+      "email": "iukkbkbkl",
+      "contactNumber": "blkkbjlbjjbj",
+      "linkedinLink": "lhvhjhbmbj",
+      "githubLink": "bblhhbbjhbmn",
+      "degree": "jhjhbjhb",
+      "university": "kggvjhbbjhbjj",
+      "year": "ukhvj,hjhb",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning",
+        "Data Preprocessing",
+        "Model Deployment",
+        "Natural Language Processing",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "summary": "Machine learning engineer experienced in developing, training, and deploying machine learning models. Skilled in data preprocessing, model evaluation, and AI-driven solution development.",
+      "id": 9
+    }
+  ]
+}
